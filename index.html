@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="HUELLAS: sistema de estampación modular de creación libre. Fabrica tu propio kit y personaliza objetos y espacios.">
+  <title>HUELLAS — Kit de estampación modular</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/GoogleSansFlex-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script defer src="script.js?v=4"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a class="brand" data-route="inicio" href="#inicio">HUELLAS</a>
+      <a data-route="fabricacion" href="#fabricacion">Fabricación</a>
+      <a data-route="modulos" href="#modulos">Módulos</a>
+      <a data-route="colores" href="#colores">Colores</a>
+      <a data-route="nosotros" href="#nosotros">Nosotros</a>
+      <a class="kit-link" data-route="kit" href="#kit">Haz tu kit</a>
+    </nav>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <section class="view home" data-view="inicio" aria-labelledby="home-title">
+      <h1 id="home-title" class="wordmark"><img src="assets/huellas-logo.svg" alt="HUELLAS" width="1040" height="150"></h1>
+      <p class="home-intro">Huella es un manual de creación libre que recoge las instrucciones, materiales y plantillas necesarias para fabricar y utilizar un kit de estampación modular. Su objetivo es facilitar la expresión de la identidad individual y la construcción de comunidad mediante un sistema accesible, abierto, modificable y reproducible.</p>
+      <figure class="hero-kit"><img src="assets/kit.webp" alt="Kit HUELLAS: caja de cartoné, manual de uso, plantillas modulares, soportes, tintas y esponjas." width="1392" height="896"></figure>
+      <footer class="page-footer"><span>Proyecto Colaborativo</span><span>Diseño de entornos libres</span><span>2026</span></footer>
+    </section>
+
+    <section class="view fabrication" data-view="fabricacion" aria-labelledby="fabrication-title" hidden>
+      <div class="page-heading heading-action">
+        <h1 id="fabrication-title">Fabricación</h1>
+        <a class="pill" href="descargas/manual-de-uso.pdf" download="HUELLAS_manual-de-uso.pdf">DESCARGA MANUAL</a>
+      </div>
+      <div class="steps">
+        <div class="step-row first-row">
+          <article class="step-card"><span class="index">01</span><div class="step-visual"><img src="assets/paso-01.png" alt="Mano trazando los módulos sobre una plantilla"></div><div class="step-copy"><h2>DIBUJA</h2><p>Coloca la plantilla sobre la goma EVA y traza los módulos.</p></div></article>
+          <article class="step-card"><span class="index">02</span><div class="step-visual"><img src="assets/paso-02.png" alt="Tijeras y módulos recortados"></div><div class="step-copy"><h2>RECORTA</h2><p>Recorta los módulos siguiendo las líneas dibujadas.</p></div></article>
+          <article class="step-card"><span class="index">03</span><div class="step-visual"><img src="assets/paso-03.png" alt="Composición de una letra con piezas geométricas"></div><div class="step-copy"><h2>COMPÓN</h2><p>Sobre la mesa, combina las piezas para formar una letra o símbolo.</p></div></article>
+        </div>
+        <div class="step-row second-row">
+          <article class="step-card"><span class="index">04</span><div class="step-visual"><img src="assets/paso-04.png" alt="Soporte de cartoné sobre los módulos"></div><div class="step-copy"><h2>PEGA SOPORTE</h2><p>Aplica pegamento al cartoné de 10 × 10 cm y bájalo sobre los módulos colocados en la mesa.</p></div></article>
+          <article class="step-card"><span class="index">05</span><div class="step-visual"><img src="assets/paso-05.png" alt="Sello montado con goma EVA en relieve"></div><div class="step-copy"><h2>TU SELLO</h2><p>Presiona el soporte y deja secar. La goma EVA queda en relieve sobre el cartoné.</p></div></article>
+          <article class="step-card"><span class="index">06</span><div class="step-visual"><img src="assets/paso-06.png" alt="Mano aplicando tinta con una esponja"></div><div class="step-copy"><h2>APLICA TINTA</h2><p>Pon un poco de tinta en la esponja y reparte sobre la goma EVA.</p></div></article>
+          <article class="step-card"><span class="index">07</span><div class="step-visual"><img src="assets/paso-07.png" alt="Mano presionando el sello y resultado de la estampación"></div><div class="step-copy"><h2>ESTAMPA</h2><p>Presiona el sello sobre la superficie que quieras personalizar y levántalo sin arrastrar.</p></div></article>
+          <article class="step-card"><span class="index">08</span><div class="step-visual"><img src="assets/paso-08.png" alt="Letras A, B y C estampadas"></div><div class="step-copy"><h2>RESULTADO</h2><p>Combina letras, formas, patrones para crear tus propios diseños.</p></div></article>
+        </div>
+      </div>
+      <footer class="page-footer"><span>Proyecto Colaborativo</span><span>Diseño de entornos libres</span><span>2026</span></footer>
+    </section>
+
+    <section class="view modules" data-view="modulos" aria-labelledby="modules-title" hidden>
+      <div class="page-heading"><h1 id="modules-title">Módulos</h1></div>
+      <div class="module-grid">
+        <figure class="module-card template"><span class="index">01</span><img src="assets/plantilla.svg" alt="Plantilla de siete módulos geométricos básicos: cuadrados, rectángulos, cuartos de círculo y triángulo."></figure>
+        <figure class="module-card alphabet"><span class="index">02</span><img src="assets/alfabeto.svg" alt="Alfabeto modular de la A a la Z, incluida la Ñ."></figure>
+        <figure class="module-card numbers"><span class="index">03</span><img src="assets/numeros.svg" alt="Números modulares del 0 al 9."></figure>
+        <figure class="module-card flowers"><span class="index">04</span><img src="assets/flores.svg" alt="Flores y tallos realizados con módulos."></figure>
+        <figure class="module-card patterns"><span class="index">05</span><img src="assets/patrones.svg" alt="Patrones geométricos repetidos a partir de los módulos."></figure>
+      </div>
+      <figure class="module-strip"><img src="assets/franja.svg" alt="" width="1058" height="236"></figure>
+      <footer class="page-footer"><span>Proyecto Colaborativo</span><span>Diseño de entornos libres</span><span>2026</span></footer>
+    </section>
+
+    <section class="view colors" data-view="colores" aria-labelledby="colors-title" hidden>
+      <div class="page-heading"><h1 id="colors-title">Mezcla colores</h1></div>
+      <div class="color-layout">
+        <div class="swatches" aria-label="Colores del kit">
+          <button type="button" class="swatch cyan" data-ink="C" aria-label="Seleccionar cian"><span aria-hidden="true">C</span><strong>CIAN</strong></button>
+          <button type="button" class="swatch magenta" data-ink="M" aria-label="Seleccionar magenta"><span aria-hidden="true">M</span><strong>MAGENTA</strong></button>
+          <button type="button" class="swatch yellow" data-ink="Y" aria-label="Seleccionar amarillo"><span aria-hidden="true">Y</span><strong>AMARILLO</strong></button>
+          <button type="button" class="swatch black" data-ink="K" aria-label="Seleccionar negro"><span aria-hidden="true">K</span><strong>NEGRO</strong></button>
+        </div>
+        <div class="laboratory">
+          <div class="lab-intro"><h2>Laboratorio de mezclas</h2><p>Selecciona dos colores y observa una aproximación digital de su combinación.</p></div>
+          <div class="lab-controls">
+            <div class="select-pair">
+              <label>COLOR 1<select id="color1"><option value="C" selected>CIAN</option><option value="M">MAGENTA</option><option value="Y">AMARILLO</option><option value="K">NEGRO</option><option value="W">BLANCO</option></select></label>
+              <span class="plus" aria-hidden="true">+</span>
+              <label>COLOR 2<select id="color2"><option value="C">CIAN</option><option value="M">MAGENTA</option><option value="Y" selected>AMARILLO</option><option value="K">NEGRO</option><option value="W">BLANCO</option></select></label>
+            </div>
+            <div class="result" aria-live="polite">
+              <div id="mix-sample" class="mix-sample" role="img" aria-label="Verde aproximado"></div>
+              <div class="mix-text"><strong id="mix-name">VERDE<br>APROXIMADO</strong><span id="mix-description">CIAN + AMARILLO</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <footer class="page-footer"><span>Proyecto Colaborativo</span><span>Diseño de entornos libres</span><span>2026</span></footer>
+    </section>
+
+    <section class="view about" data-view="nosotros" aria-labelledby="about-title" hidden>
+      <div class="page-heading"><h1 id="about-title">Nosotros</h1></div>
+      <div class="about-layout">
+        <div class="about-copy">
+          <p>HUELLAS nace de un proyecto colaborativo con Las Acacias. Su objetivo es ofrecer herramientas para que cada persona pueda expresar su identidad y personalizar objetos y espacios cotidianos.</p>
+          <p>El sistema se puede fabricar con materiales accesibles y reproducir desde estas guías. No hay una única forma correcta de crear.</p>
+        </div>
+        <figure class="about-composition">
+          <img id="about-pattern" src="assets/comunidad-1.svg" alt="Composición de cuartos de círculo que se unen formando círculos y figuras compartidas." width="320" height="320">
+          <figcaption class="about-composition-caption">
+            <p>Un mismo sistema, distintas huellas.</p>
+            <button type="button" class="pill recombine-button" id="recombine" aria-controls="about-pattern">Recombina los módulos <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M5 8a8 8 0 0 1 13-2l2 3M19 16a8 8 0 0 1-13 2l-2-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <span id="composition-status" class="sr-only" aria-live="polite"></span>
+          </figcaption>
+        </figure>
+      </div>
+      <footer class="page-footer"><span>Proyecto Colaborativo</span><span>Diseño de entornos libres</span><span>2026</span></footer>
+    </section>
+
+    <section class="view downloads" data-view="kit" aria-labelledby="download-title" hidden>
+      <h1 id="download-title" class="sr-only">Haz tu kit</h1>
+      <div class="download-list">
+        <article class="download-row">
+          <div class="download-info"><h2>Descargar Manual de Uso</h2><p>A3 plegable con información, pasos, materiales, módulos y ejemplos.</p></div>
+          <a class="download-button" href="descargas/manual-de-uso.pdf" download="HUELLAS_manual-de-uso.pdf" aria-label="Descargar manual de uso, PDF"><span>DESCARGA<br>AQUÍ</span><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 7v34m-13-13 13 13 13-13M10 44v13h44V44" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </article>
+        <article class="download-row">
+          <div class="download-info"><h2>Descargar Plantillas</h2><p>Dos plantillas: una de los módulos y otra de creación de las composiciones.</p></div>
+          <a class="download-button" href="descargas/plantillas.pdf" download="HUELLAS_plantillas.pdf" aria-label="Descargar plantillas, PDF"><span>DESCARGA<br>AQUÍ</span><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 7v34m-13-13 13 13 13-13M10 44v13h44V44" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </article>
+        <article class="download-row">
+          <div class="download-info"><h2>Descargar Caja</h2><p>Planimetrías de las piezas de cartoné para cortar y ensamblar tu propia caja.</p></div>
+          <a class="download-button" href="descargas/caja.pdf" download="HUELLAS_caja.pdf" aria-label="Descargar planimetrías de la caja, PDF"><span>DESCARGA<br>AQUÍ</span><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 7v34m-13-13 13 13 13-13M10 44v13h44V44" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </article>
+      </div>
+      <footer class="page-footer"><span>Proyecto Colaborativo</span><span>Diseño de entornos libres</span><span>2026</span></footer>
+    </section>
+  </main>
+  <noscript><p class="no-script">Activa JavaScript para navegar por las secciones y utilizar el laboratorio de mezclas. Puedes descargar <a href="descargas/manual-de-uso.pdf">el manual</a>, <a href="descargas/plantillas.pdf">las plantillas</a> y <a href="descargas/caja.pdf">la caja</a> directamente.</p></noscript>
+</body>
+</html>
